@@ -26,13 +26,13 @@ Latest tag: `v0.0.1`.
 
 ## Part of FreeSynergy
 
-Maps belongs to the groupware suite, next to people, calendar, wiki and messenger. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
+Maps belongs to the groupware suite, next to people, calendar, wiki and messenger. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy-Net/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
 
 
 ## For developers
 
 - Workspace crate: `fs-maps-core` (tile sources, cache, region download, places). Callers depend on the `TileSource` trait.
-- The contract is `places.capnp` in [fs-interfaces](https://github.com/FreeSynergy/fs-interfaces) (draft). Maps owns it.
+- The contract is `places.capnp` in [fs-interfaces](https://github.com/FreeSynergy-Net/fs-kernel-interfaces) (draft). Maps owns it.
 - Build and test: `cargo build --workspace` and `cargo test --workspace`. Examples: `fetch_tiles` and `places` (`cargo run -p fs-maps-core --example places`).
 - Research behind the policy rules is in `RESEARCH.md`; design in [DESIGN.md](DESIGN.md).
 - Licence: MIT OR Apache-2.0.
