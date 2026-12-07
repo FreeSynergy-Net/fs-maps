@@ -7,7 +7,7 @@ license.workspace = true
 rust-version.workspace = true
 
 [dependencies]
-fs-maps-core = { path = "../fs-maps-core" }
+fs-maps-core = { path = "../fs-maps-core", version = "0.0.4" }
 fs-interfaces = { git = "https://github.com/FreeSynergy/fs-interfaces", tag = "v0.0.14", features = ["rpc"] }
 fs-types = { git = "https://github.com/FreeSynergy/fs-interfaces", tag = "v0.0.2" }
 # One revision of fs-components for all of them (the shell types must be the same crate): the commit 31a6dc0 is
@@ -24,7 +24,7 @@ serde_json = "1"
 tokio = { version = "1", features = ["rt", "sync", "time", "macros"] }
 
 [dev-dependencies]
-fs-maps-server = { path = "../fs-maps-server" }
+fs-maps-server = { path = "../fs-maps-server", version = "0.0.4" }
 fs-objects = { git = "https://github.com/FreeSynergy/fs-objects", tag = "v0.0.1" }
 tempfile = "3"
 tokio = { version = "1", features = ["full"] }
