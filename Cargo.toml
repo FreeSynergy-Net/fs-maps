@@ -13,8 +13,26 @@ rust-version = "1.89"
 # fs-types v0.0.2 (the version fs-admin-frontend uses) brings its own fs-interfaces v0.0.2; ours is the newer one with
 # `Places.types`. Both are in the build; the descriptions cross between them as plain values (`describe/wire.rs`).
 
-# Window resize crash (wgpu validation error when the window is enlarged), and the fast update path: restyle only the
-# nodes an incremental update replaced, no whole-tree layout-rule pass (Thread B). Pinned to commits (coding.md section 8).
+# Blinc comes from the approved tag of our unchanged mirror of project-blinc/Blinc (fs-tool-release
+# scripts/blinc-approved.txt). fs-components at the revision this program pins still names the crates.io releases,
+# so every blinc_* crate is redirected here, all to the same tag.
 [patch.crates-io]
-blinc_app = { git = "https://github.com/FreeSynergy/blinc-app-fix", rev = "5180d4eae80034d851d98464861f098d69eceaf0" }
-blinc_layout = { git = "https://github.com/FreeSynergy/blinc-layout-fix", rev = "cb17db8111f2037473e6e02b6784628ca0dca151" }
+blinc_animation = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_app = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_cn = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_core = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_css = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_flow = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_gpu = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_icons = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_image = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_layout = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_macros = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_noto_emoji = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_paint = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_platform = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_platform_desktop = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_router = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_svg = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_text = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
+blinc_theme = { git = "https://github.com/FreeSynergy-Net/Blinc", tag = "fs-blinc-3.3" }
