@@ -1,4 +1,5 @@
 [package]
+publish = false
 name = "fs-maps-app"
 description = "The maps program of FreeSynergy, window: the shell (ADR 0065), the component Karte and the generated Admin frontend over the Cap'n Proto socket. Data and wiring only."
 version.workspace = true

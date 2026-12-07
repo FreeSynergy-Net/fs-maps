@@ -1,4 +1,5 @@
 [package]
+publish = false
 name = "fs-maps-core"
 description = "FreeSynergy maps core: on-demand PMTiles tile sources, size-limited cache, offline regions, places"
 version.workspace = true

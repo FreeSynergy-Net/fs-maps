@@ -1,4 +1,5 @@
 [package]
+publish = false
 name = "fs-maps"
 description = "FreeSynergy.Maps: places and map tiles. Without arguments the window opens; `serve` runs the server."
 version.workspace = true

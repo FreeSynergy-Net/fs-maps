@@ -1,4 +1,5 @@
 [package]
+publish = false
 name = "fs-maps-server"
 description = "Cap'n Proto server of FreeSynergy maps: the contract places.capnp over a Unix socket, in front of any Places provider and TileSource"
 version.workspace = true
