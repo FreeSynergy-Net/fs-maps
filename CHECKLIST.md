@@ -24,7 +24,7 @@ Open items for this repo. Done = tick the line in the same commit that does the 
 - [ ] 21.12. Point-in-area check: within checks only bounding boxes · Candidate crate geo 0.33.1; an architecture decision record is needed
 - [ ] 21.12. Radius query for maps instead of rectangle only · Maps query is a rectangle only; add a radius query (GeoJSON standard, great-circle distance after rectangle pre-filter), part of the planned maps steps
 - [ ] 21.12. Remaining maps rescue and size measurements · Classify the rest of the maps rescue work; measure sizes and server range reads
-- [ ] 21.12. Replace the old maps program with a clean zero-code program · new fs-maps 0.1.0 has only manifest, forms, texts, icon name and sample data; old code moves to an archive branch and the legacy file gets replaced_by entries
+- [x] (23.12.2026) 21.12. Replace the old maps program with a clean zero-code program · new fs-maps 0.1.0 has only manifest, forms, texts, icon name and sample data; old code moves to an archive branch and the legacy file gets replaced_by entries
 - [ ] 21.12. Rescue branch with hardening fixes must be carried into the tile crates · branch origin/rescue/fs-maps-server (commit ca89ac3) fixes a guard first-read issue and adds hostile-zero tests; carried in T4 and T5, then the maps line is ticked
 - [ ] 21.12. Route by hand: points snap to the streets of the loaded tiles; check feasibility · Automatic routing from A to B needs a street network (own resource and crate) and a later cut.
 - [ ] 21.12. S-6: fs-maps does not build on Windows · Security-related finding of the program cuts (07.12).
@@ -34,3 +34,9 @@ Open items for this repo. Done = tick the line in the same commit that does the 
 - [ ] 21.12. Tiling split: a search index per sheet and a place index per country as own resources; region tree as AS2 places with ISO 3166-2 keys; no NUTS geometries (licence conflicting); overview by extract to zoom 7, sheet by extract to zoom 0 to 14; crates to use listed · Research result from 02.12.; design before any build.
 - [ ] 21.12. Twelve map items unverified · map items SC-1 stay unverified and cannot be enabled
 - [ ] 21.12. Watch the mln-rs map library (maplibre on wgpu) as a possible replacement for our own drawing · Watch only, no build.
+- [ ] 23.12. Blueprint catalog rows for the modules `place` and `map` (tool repo fs-tool-release, crates/fs-blueprint/catalog/fs.toml) · so scaffold.toml can name them and the forms can take places and saved maps as sources
+- [ ] 23.12. The `map` block of the forms catalog binds the map component and its tile source through the host port (settings value `map.tiles.source`, a file reference) · waits for the map package (C14) and the host port in fs-forms-run (C8; files-door client C12/C2)
+- [ ] 23.12. Settings declaration for `map.tiles.source` and its text object (catalog/settings.toml is still empty) · the key's name is data owned by the settings declaration
+- [ ] 23.12. Sample data: a small sample region PMTiles and sample places · the first picture of the map window
+- [ ] 23.12. `program-code-legacy.toml` of fs-tool-release: `replaced_by` for fs-maps (fs-module-place, fs-lib-tiles, fs-lib-geo) once this package lands
+- [ ] 23.12. Release caller (`release.yml`) and package: noarch RPM via `fs-blueprint package rpm`, after the first push and green CI

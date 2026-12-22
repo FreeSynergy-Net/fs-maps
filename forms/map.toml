@@ -1,0 +1,35 @@
+# forms description of the ONE frontend "map": a window with the map block. The tile source comes to the block through the host port (settings value `map.tiles.source`, a file reference); without one the block says so.
+schema = 4
+kind = "frontend"
+id = "map"
+extends = "net.freesynergy.Maps"
+exec = "fs-forms-run"
+title = "maps-title"
+style = "default"
+
+[[menu]]
+elem = "menu:0"
+kind = "standard-program"
+
+[[page]]
+elem = "page:map"
+page = "map"
+frame = "workbench"
+navigation = "single"
+
+[[page.place]]
+elem = "block:map/main"
+at = "main"
+block = "map"
+
+[[message]]
+elem = "message:maps-title/de"
+key = "maps-title"
+lang = "de"
+text = "Karten"
+
+[[message]]
+elem = "message:maps-title/en"
+key = "maps-title"
+lang = "en"
+text = "Maps"

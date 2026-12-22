@@ -1,0 +1,29 @@
+# Blueprint of fs-maps (schema 2). Data-only package: a map window over the map component, tiles from one local PMTiles source chosen in the settings.
+# First slice (23.12.2026): no records yet; the places and the saved maps come from the modules `place` and `map` once they are in the blueprint catalog (cards).
+schema = 2
+
+[program]
+name = "maps"
+version = "0.1.0"
+skeleton = "0.1.0"
+capability = "places"
+categories = ["Utility", "Maps"]
+starter_min = "0.7.0"
+"fs:link" = "*=linked,process"
+summary = { en = "Maps", de = "Karten" }
+description = { en = "Look at a map from tiles on your own computer. This first version shows one map source that you choose in the settings; places and saved maps follow.", de = "Sieh dir eine Karte aus Kacheln auf deinem eigenen Rechner an. Diese erste Version zeigt eine Kartenquelle, die du in den Einstellungen wählst; Orte und gespeicherte Karten folgen." }
+
+[contract]
+version = "0.1"
+id = "0xc52b593007235ae2"
+provides = []
+
+[ci]
+release = "d2a5b2da4ef1407f50a69c8b9d01cd9822c24640"
+
+# ONE frontend: the map window (forms/map.toml).
+[[frontend]]
+standard = "map"
+layout = "forms/map.toml"
+covers = "all"
+recommended = true
